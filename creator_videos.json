@@ -5865,6 +5865,13 @@
     "IGN": {
       "nexon": [
         {
+          "id": "hmvyi48WAZA",
+          "title": "Vindictus: Defying Fate - Official Fiona Character Story Trailer",
+          "date": "2026-11-29T22:00:20Z",
+          "game": "빈디커스",
+          "url": "https://www.youtube.com/watch?v=hmvyi48WAZA"
+        },
+        {
           "id": "Nh2WRm_upck",
           "title": "ARC Raiders - Official New Event: Flickering Flames Trailer",
           "date": "2026-11-24T14:26:22Z",
@@ -8174,5 +8181,5 @@
       ]
     }
   },
-  "fetched_at": "2026-11-29T06:33:17.388290+00:00"
+  "fetched_at": "2026-11-30T07:14:12.809970+00:00"
 }
