@@ -7696,6 +7696,20 @@
     "GameTrailers": {
       "nexon": [
         {
+          "id": "kpWg6_B2-Qc",
+          "title": "Embers of the Uncrowned - Official Second Steam Playtest Trailer",
+          "date": "2026-12-04T02:00:27Z",
+          "game": "EOTU",
+          "url": "https://www.youtube.com/watch?v=kpWg6_B2-Qc"
+        },
+        {
+          "id": "RCEoW1d4PSA",
+          "title": "The First Descendant - Official Colosseum-A Gameplay Trailer",
+          "date": "2026-12-03T02:00:25Z",
+          "game": "퍼디",
+          "url": "https://www.youtube.com/watch?v=RCEoW1d4PSA"
+        },
+        {
           "id": "1GqMuBRrmHM",
           "title": "Vindictus: Defying Fate - Official Fiona Character Story Trailer",
           "date": "2026-11-25T14:52:34Z",
@@ -8216,5 +8230,5 @@
       ]
     }
   },
-  "fetched_at": "2026-12-07T07:11:26.669414+00:00"
+  "fetched_at": "2026-12-08T10:25:30.680370+00:00"
 }
