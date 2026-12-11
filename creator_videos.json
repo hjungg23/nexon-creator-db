@@ -7373,6 +7373,13 @@
     "PlayStation Blog": {
       "nexon": [
         {
+          "id": "0PgQ82XHrRQ",
+          "title": "Vindictus: Defying Fate - TGA Gameplay Trailer | PS5 Games",
+          "date": "2026-12-11T04:18:06Z",
+          "game": "빈디커스",
+          "url": "https://www.youtube.com/watch?v=0PgQ82XHrRQ"
+        },
+        {
           "id": "Hv1-wDoeF84",
           "title": "The First Descendant - Colosseum-A PvEvP Content Trailer | PS5 Games",
           "date": "2026-12-03T02:00:25Z",
@@ -8258,5 +8265,5 @@
       ]
     }
   },
-  "fetched_at": "2026-12-10T13:49:31.867459+00:00"
+  "fetched_at": "2026-12-11T14:20:16.003010+00:00"
 }
