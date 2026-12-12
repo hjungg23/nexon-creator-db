@@ -5893,6 +5893,34 @@
     "IGN": {
       "nexon": [
         {
+          "id": "RDov7M1xG2A",
+          "title": "Nakwon: Last Paradise - Official Gameplay Beta Release Date Trailer | The Game Awards 2026",
+          "date": "2026-12-11T05:30:51Z",
+          "game": "낙원",
+          "url": "https://www.youtube.com/watch?v=RDov7M1xG2A"
+        },
+        {
+          "id": "Hu33xmBxXDI",
+          "title": "Vindictus: Defying Fate - Official Gameplay Trailer | The Game Awards 2026",
+          "date": "2026-12-11T04:09:36Z",
+          "game": "빈디커스",
+          "url": "https://www.youtube.com/watch?v=Hu33xmBxXDI"
+        },
+        {
+          "id": "Kxr5phH2Xq8",
+          "title": "Nakwon: Last Paradise Game Overview - Zombies, Survival, Extraction",
+          "date": "2026-12-11T04:00:37Z",
+          "game": "낙원",
+          "url": "https://www.youtube.com/watch?v=Kxr5phH2Xq8"
+        },
+        {
+          "id": "Jvi3sjzb4e8",
+          "title": "Nakwon: Last Paradise: New Gameplay Details &amp; Open Beta Dates",
+          "date": "2026-12-11T04:00:10Z",
+          "game": "낙원",
+          "url": "https://www.youtube.com/watch?v=Jvi3sjzb4e8"
+        },
+        {
           "id": "vsb8l55WSa4",
           "title": "ARC Raiders - Official The Shepherd Set Trailer",
           "date": "2026-12-09T18:00:19Z",
@@ -8265,5 +8293,5 @@
       ]
     }
   },
-  "fetched_at": "2026-12-11T14:20:16.003010+00:00"
+  "fetched_at": "2026-12-12T14:12:33.543442+00:00"
 }
