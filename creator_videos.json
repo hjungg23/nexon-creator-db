@@ -7759,6 +7759,41 @@
     "GameTrailers": {
       "nexon": [
         {
+          "id": "bsffY9r4g6s",
+          "title": "Nakwon: Last Paradise - Official Gameplay Beta Release Date Trailer | The Game Awards 2026",
+          "date": "2026-12-11T04:41:51Z",
+          "game": "낙원",
+          "url": "https://www.youtube.com/watch?v=bsffY9r4g6s"
+        },
+        {
+          "id": "zeJdwCniVFk",
+          "title": "Vindictus: Defying Fate - Official Gameplay Trailer | The Game Awards 2026",
+          "date": "2026-12-11T04:41:12Z",
+          "game": "빈디커스",
+          "url": "https://www.youtube.com/watch?v=zeJdwCniVFk"
+        },
+        {
+          "id": "qotle6Ej57o",
+          "title": "ARC Raiders - Official The Shepherd Set Trailer",
+          "date": "2026-12-09T17:44:52Z",
+          "game": "ARC레이더스",
+          "url": "https://www.youtube.com/watch?v=qotle6Ej57o"
+        },
+        {
+          "id": "Dh5YnwJR3rc",
+          "title": "ARC Raiders - Official Update 2.9 Features Trailer",
+          "date": "2026-12-08T19:23:08Z",
+          "game": "ARC레이더스",
+          "url": "https://www.youtube.com/watch?v=Dh5YnwJR3rc"
+        },
+        {
+          "id": "nhgYAS8-WeY",
+          "title": "ARC Raiders - Official Flickering Flames: Part 2 Update Trailer",
+          "date": "2026-12-08T15:00:06Z",
+          "game": "ARC레이더스",
+          "url": "https://www.youtube.com/watch?v=nhgYAS8-WeY"
+        },
+        {
           "id": "kpWg6_B2-Qc",
           "title": "Embers of the Uncrowned - Official Second Steam Playtest Trailer",
           "date": "2026-12-04T02:00:27Z",
@@ -8293,5 +8328,5 @@
       ]
     }
   },
-  "fetched_at": "2026-12-15T19:00:43.949665+00:00"
+  "fetched_at": "2026-12-16T11:26:07.107484+00:00"
 }
