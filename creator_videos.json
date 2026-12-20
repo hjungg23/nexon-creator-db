@@ -7408,6 +7408,13 @@
     "PlayStation Blog": {
       "nexon": [
         {
+          "id": "1vq8MpMoGoo",
+          "title": "Vindictus: Defying Fate - Open Beta Test Trailer | PS5 Games",
+          "date": "2026-12-18T03:00:32Z",
+          "game": "빈디커스",
+          "url": "https://www.youtube.com/watch?v=1vq8MpMoGoo"
+        },
+        {
           "id": "0PgQ82XHrRQ",
           "title": "Vindictus: Defying Fate - TGA Gameplay Trailer | PS5 Games",
           "date": "2026-12-11T04:18:06Z",
@@ -8335,5 +8342,5 @@
       ]
     }
   },
-  "fetched_at": "2026-12-19T04:32:33.102674+00:00"
+  "fetched_at": "2026-12-20T04:19:40.769912+00:00"
 }
