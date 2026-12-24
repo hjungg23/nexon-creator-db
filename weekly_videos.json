@@ -1,6 +1,28 @@
 {
   "videos": [
     {
+      "id": "Y1OiIumk4go",
+      "title": "The Daring: Happy Holidays | ARC Raiders",
+      "channel": "ARC Raiders",
+      "thumb": "https://i.ytimg.com/vi/Y1OiIumk4go/mqdefault.jpg",
+      "date": "2026-12-22T17:10:00Z",
+      "views": 138448,
+      "url": "https://www.youtube.com/watch?v=Y1OiIumk4go",
+      "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
+      "id": "4dIWm5HOErU",
+      "title": "Dear Embark, I&#39;m getting abused 😭 #arcraiders #gaming #gameplay #fyp #ytshorts",
+      "channel": "FadeClippedYou",
+      "thumb": "https://i.ytimg.com/vi/4dIWm5HOErU/mqdefault.jpg",
+      "date": "2026-12-22T21:55:26Z",
+      "views": 97676,
+      "url": "https://www.youtube.com/watch?v=4dIWm5HOErU",
+      "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
       "id": "H8NyXtdWzSA",
       "title": "Vindictus: Defying Fate - Noctia Character Trailer",
       "channel": "Vindictus: Defying Fate",
@@ -9,6 +31,28 @@
       "views": 58634,
       "url": "https://www.youtube.com/watch?v=H8NyXtdWzSA",
       "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "CR6TeZ0HCk4",
+      "title": "Using the Items Nobody Uses in ARC Raiders (Part 3) 🔴",
+      "channel": "FadeClippedYou",
+      "thumb": "https://i.ytimg.com/vi/CR6TeZ0HCk4/mqdefault.jpg",
+      "date": "2026-12-24T02:59:20Z",
+      "views": 32678,
+      "url": "https://www.youtube.com/watch?v=CR6TeZ0HCk4",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "-ezvnGP2Vck",
+      "title": "Embark&#39;s &#39;New ARC&#39; Isn&#39;t What You Think",
+      "channel": "Raider Logic",
+      "thumb": "https://i.ytimg.com/vi/-ezvnGP2Vck/mqdefault.jpg",
+      "date": "2026-12-23T21:46:14Z",
+      "views": 30445,
+      "url": "https://www.youtube.com/watch?v=-ezvnGP2Vck",
+      "game": "엠바크",
       "plat": "YouTube"
     },
     {
@@ -34,6 +78,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "AnNe2_VRoIw",
+      "title": "🟥 EMBARK PARTNER 🟥 ARC RANKED (CHINA) 🟥 LATE LATE NIGHT SECRET SESSION 🟥",
+      "channel": "lyr1c",
+      "thumb": "https://i.ytimg.com/vi/AnNe2_VRoIw/mqdefault.jpg",
+      "date": "2026-12-23T19:51:22Z",
+      "views": 16197,
+      "url": "https://www.youtube.com/watch?v=AnNe2_VRoIw",
+      "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
       "id": "Ld6Dxv0_nzc",
       "title": "Solo PVP Lobbies in ARC Raiders | Embark Partner",
       "channel": "Phixate",
@@ -53,6 +108,28 @@
       "views": 9701,
       "url": "https://www.youtube.com/watch?v=aSwGS0DvgMc",
       "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
+      "id": "tYLMDrsf-88",
+      "title": "The enemies launched a sudden attack ",
+      "channel": "Tru Tano",
+      "thumb": "https://i.ytimg.com/vi/tYLMDrsf-88/mqdefault.jpg",
+      "date": "2026-12-23T05:58:12Z",
+      "views": 9520,
+      "url": "https://www.youtube.com/watch?v=tYLMDrsf-88",
+      "game": "서든어택",
+      "plat": "YouTube"
+    },
+    {
+      "id": "WTJWMiiCtAA",
+      "title": "China Is Showing Embark How PvE Should Be Done!",
+      "channel": "Nickels",
+      "thumb": "https://i.ytimg.com/vi/WTJWMiiCtAA/mqdefault.jpg",
+      "date": "2026-12-22T23:16:16Z",
+      "views": 7867,
+      "url": "https://www.youtube.com/watch?v=WTJWMiiCtAA",
+      "game": "엠바크",
       "plat": "YouTube"
     },
     {
@@ -122,6 +199,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "VRNo5cSlGOg",
+      "title": "Vindictus: Defying Fate - Noctia Trailer - Beta Test - PC/Console - EN",
+      "channel": "rendermax",
+      "thumb": "https://i.ytimg.com/vi/VRNo5cSlGOg/mqdefault.jpg",
+      "date": "2026-12-23T15:30:44Z",
+      "views": 5318,
+      "url": "https://www.youtube.com/watch?v=VRNo5cSlGOg",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "fguoccyOlCk",
+      "title": "🎉 2026 DNF Festival (Eng Sub)",
+      "channel": "Dungeon Fighter Online",
+      "thumb": "https://i.ytimg.com/vi/fguoccyOlCk/mqdefault.jpg",
+      "date": "2026-12-23T09:00:29Z",
+      "views": 5109,
+      "url": "https://www.youtube.com/watch?v=fguoccyOlCk",
+      "game": "DNF",
+      "plat": "YouTube"
+    },
+    {
       "id": "RLdAxxJhMmE",
       "title": "We got EMBARK PARTNER!",
       "channel": "eeemsie",
@@ -144,6 +243,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "X4_HQrGrWZM",
+      "title": "Blue Archive - Ikumi Live2D",
+      "channel": "Jaymie",
+      "thumb": "https://i.ytimg.com/vi/X4_HQrGrWZM/mqdefault.jpg",
+      "date": "2026-12-23T13:15:44Z",
+      "views": 4608,
+      "url": "https://www.youtube.com/watch?v=X4_HQrGrWZM",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
       "id": "eebxWJf7Z6Y",
       "title": "ARC Raiders Just Got a HUGE Customization Upgrade!",
       "channel": "Wardog Gaming",
@@ -152,6 +262,17 @@
       "views": 4287,
       "url": "https://www.youtube.com/watch?v=eebxWJf7Z6Y",
       "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
+      "id": "_1PvmL06duk",
+      "title": "2k Sub Celebration! HAPPY HOLIDAYS HUG YOUR LOVED ONES  🎉 #MESOSONLY | MapleStory Classic",
+      "channel": "syno",
+      "thumb": "https://i.ytimg.com/vi/_1PvmL06duk/mqdefault.jpg",
+      "date": "2026-12-23T23:47:01Z",
+      "views": 4152,
+      "url": "https://www.youtube.com/watch?v=_1PvmL06duk",
+      "game": "메이플",
       "plat": "YouTube"
     },
     {
@@ -188,6 +309,39 @@
       "plat": "YouTube"
     },
     {
+      "id": "Ty-roFjJZo8",
+      "title": "QUANAH LETHE 7/10 PITCH 1/7 ETERNAL (i did not fix my schedule xd)",
+      "channel": "MisusingTV",
+      "thumb": "https://i.ytimg.com/vi/Ty-roFjJZo8/mqdefault.jpg",
+      "date": "2026-12-23T21:47:38Z",
+      "views": 3549,
+      "url": "https://www.youtube.com/watch?v=Ty-roFjJZo8",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
+      "id": "nAjo1tFbjNw",
+      "title": "Embark handed me a fake smoke grenade I guess #thefinals #reachthefinals #embarkpartner",
+      "channel": "Lefty1A",
+      "thumb": "https://i.ytimg.com/vi/nAjo1tFbjNw/mqdefault.jpg",
+      "date": "2026-12-22T23:32:38Z",
+      "views": 3435,
+      "url": "https://www.youtube.com/watch?v=nAjo1tFbjNw",
+      "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
+      "id": "dxSevdUSceM",
+      "title": "I Was Here 8 Hours Ago | Zenith vs Windia | MapleStory Classic World Animation",
+      "channel": "ZaatarBolt",
+      "thumb": "https://i.ytimg.com/vi/dxSevdUSceM/mqdefault.jpg",
+      "date": "2026-12-23T20:28:30Z",
+      "views": 3305,
+      "url": "https://www.youtube.com/watch?v=dxSevdUSceM",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
       "id": "-u9KYs5E_BI",
       "title": "This was a hard stream to end",
       "channel": "ProfessorX Maple",
@@ -199,6 +353,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "JwEF6HMXSY0",
+      "title": "Embark Has Some TOUGH Decisions to Make With ARC Raiders...",
+      "channel": "Wardog Gaming",
+      "thumb": "https://i.ytimg.com/vi/JwEF6HMXSY0/mqdefault.jpg",
+      "date": "2026-12-23T14:00:39Z",
+      "views": 3218,
+      "url": "https://www.youtube.com/watch?v=JwEF6HMXSY0",
+      "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
       "id": "MUWrDawp4Zg",
       "title": "Descendant Guide: End Game Growth | The First Descendant",
       "channel": "The First Descendant",
@@ -207,6 +372,28 @@
       "views": 3036,
       "url": "https://www.youtube.com/watch?v=MUWrDawp4Zg",
       "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "uJRGwzhM8gU",
+      "title": "This MONSTER Looks TERRIFYING! | Vindictus: Defying Fate #shorts",
+      "channel": "WuGod YT",
+      "thumb": "https://i.ytimg.com/vi/uJRGwzhM8gU/mqdefault.jpg",
+      "date": "2026-12-23T22:13:21Z",
+      "views": 3019,
+      "url": "https://www.youtube.com/watch?v=uJRGwzhM8gU",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "T__XnBb1sKM",
+      "title": "The Cathedral&#39;s Merry Christmas ~ Remedial Knights&#39; Gift ~ 🎄✨ 【BLUE ARCHIVE】",
+      "channel": "Akugaki Koa Ch. ChromaSHIFT",
+      "thumb": "https://i.ytimg.com/vi/T__XnBb1sKM/mqdefault.jpg",
+      "date": "2026-12-23T23:25:01Z",
+      "views": 2965,
+      "url": "https://www.youtube.com/watch?v=T__XnBb1sKM",
+      "game": "블루아카이브",
       "plat": "YouTube"
     },
     {
@@ -243,6 +430,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "zLRa3vfORMo",
+      "title": "GM said thanks, then a 12-hour ban near Henesys in MapleStory Classic #MapleStoryClassic #shorts",
+      "channel": "Henesys Times",
+      "thumb": "https://i.ytimg.com/vi/zLRa3vfORMo/mqdefault.jpg",
+      "date": "2026-12-22T17:00:35Z",
+      "views": 2447,
+      "url": "https://www.youtube.com/watch?v=zLRa3vfORMo",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
+      "id": "1kohlqlCPSg",
+      "title": "Post Pub Grind | Maplestory Classic",
+      "channel": "HaastingsMaple",
+      "thumb": "https://i.ytimg.com/vi/1kohlqlCPSg/mqdefault.jpg",
+      "date": "2026-12-23T21:44:35Z",
+      "views": 2162,
+      "url": "https://www.youtube.com/watch?v=1kohlqlCPSg",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
       "id": "hPAJNikLkG4",
       "title": "Talkin&#39; About Quanah Plans And Updates | MapleStory",
       "channel": "Brother Chris",
@@ -273,6 +482,28 @@
       "views": 1875,
       "url": "https://www.youtube.com/watch?v=gM8MM2qInes",
       "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
+      "id": "OXJPmvwQNFg",
+      "title": "Embark&#39;s New ARC Is Just a Leaper #arcraiders #shorts",
+      "channel": "Raider Logic",
+      "thumb": "https://i.ytimg.com/vi/OXJPmvwQNFg/mqdefault.jpg",
+      "date": "2026-12-24T03:21:53Z",
+      "views": 1768,
+      "url": "https://www.youtube.com/watch?v=OXJPmvwQNFg",
+      "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
+      "id": "OPEi1_VVb8M",
+      "title": "Will This Recent Update Nerf Quanah? Let&#39;s Talk About It!",
+      "channel": "YBR Plays",
+      "thumb": "https://i.ytimg.com/vi/OPEi1_VVb8M/mqdefault.jpg",
+      "date": "2026-12-22T17:40:13Z",
+      "views": 1658,
+      "url": "https://www.youtube.com/watch?v=OPEi1_VVb8M",
+      "game": "넥슨",
       "plat": "YouTube"
     },
     {
@@ -331,6 +562,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "lOz8wJS0uXU",
+      "title": "pop run 3d #poprun3d #poprun3dlive #youtubeshorts",
+      "channel": "Nexon Gaming",
+      "thumb": "https://i.ytimg.com/vi/lOz8wJS0uXU/mqdefault.jpg",
+      "date": "2026-12-23T05:30:13Z",
+      "views": 1332,
+      "url": "https://www.youtube.com/watch?v=lOz8wJS0uXU",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
+      "id": "-fxvBdYTcp4",
+      "title": "DAY 10: CLUTCHMAS | ARC RAIDING w/ @eeemsie &amp; @abstract | EMBARK PARTNER",
+      "channel": "TheClutchJackson",
+      "thumb": "https://i.ytimg.com/vi/-fxvBdYTcp4/mqdefault.jpg",
+      "date": "2026-12-23T03:54:37Z",
+      "views": 1316,
+      "url": "https://www.youtube.com/watch?v=-fxvBdYTcp4",
+      "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
       "id": "rKIYdS4hUfg",
       "title": "ARC Raiders - Cantina Legend - TRIALS TRIALS TRIALS :)",
       "channel": "Wwaadduupp",
@@ -364,6 +617,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "MkhLjmby7ZY",
+      "title": "pop run 3d #poprun3d #poprun3dlive #youtubeshorts",
+      "channel": "Nexon Gaming",
+      "thumb": "https://i.ytimg.com/vi/MkhLjmby7ZY/mqdefault.jpg",
+      "date": "2026-12-23T11:23:31Z",
+      "views": 1239,
+      "url": "https://www.youtube.com/watch?v=MkhLjmby7ZY",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
       "id": "NBhEFYCBHa4",
       "title": "This NEW Zombie Extraction Game Looks INSANE!",
       "channel": "Ultimate Survival",
@@ -383,6 +647,17 @@
       "views": 1212,
       "url": "https://www.youtube.com/watch?v=og96HJHK1AA",
       "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
+      "id": "MjY3fLsdWds",
+      "title": "Arc Raiders two major updates a year controversy #extractionshooter",
+      "channel": "Conlevens Loading. . .",
+      "thumb": "https://i.ytimg.com/vi/MjY3fLsdWds/mqdefault.jpg",
+      "date": "2026-12-23T15:30:23Z",
+      "views": 1207,
+      "url": "https://www.youtube.com/watch?v=MjY3fLsdWds",
+      "game": "엠바크",
       "plat": "YouTube"
     },
     {
@@ -452,6 +727,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "35CZdOtGI4A",
+      "title": "Kenangan Terindah || Blue Archive #anime #alightmotion #bluearchiveglobal #shorts",
+      "channel": "Nike Namitaka",
+      "thumb": "https://i.ytimg.com/vi/35CZdOtGI4A/mqdefault.jpg",
+      "date": "2026-12-24T01:15:48Z",
+      "views": 1092,
+      "url": "https://www.youtube.com/watch?v=35CZdOtGI4A",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
       "id": "tKEcG-Otfbw",
       "title": "DAY 8: CLUTCHMAS | SHORT ARC STREAM | EMBARK PARTNER",
       "channel": "TheClutchJackson",
@@ -496,6 +782,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "iRP7gsvDIow",
+      "title": "В ЭТОМ ГОРОДЕ ЗОМБИ — НЕ САМАЯ БОЛЬШАЯ ПРОБЛЕМА! #игрынапк #steam #кооперативныеигры",
+      "channel": "Da Fi",
+      "thumb": "https://i.ytimg.com/vi/iRP7gsvDIow/mqdefault.jpg",
+      "date": "2026-12-23T20:45:17Z",
+      "views": 1022,
+      "url": "https://www.youtube.com/watch?v=iRP7gsvDIow",
+      "game": "낙원",
+      "plat": "YouTube"
+    },
+    {
+      "id": "cll41gZL7hw",
+      "title": "Arc Raiders Extraction Glitch #arcraiders #arcraidersgameplay #arcraidersclips #glitch #fyp",
+      "channel": "Ram",
+      "thumb": "https://i.ytimg.com/vi/cll41gZL7hw/mqdefault.jpg",
+      "date": "2026-12-24T01:16:14Z",
+      "views": 1014,
+      "url": "https://www.youtube.com/watch?v=cll41gZL7hw",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
       "id": "lmRvMShtuv8",
       "title": "this beta adds an original character, noctia",
       "channel": "Tholwaldor",
@@ -529,6 +837,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "4TSLGQ5ljho",
+      "title": "The First Descendant: Colosseum is out now #shorts",
+      "channel": "Tekfor Studios",
+      "thumb": "https://i.ytimg.com/vi/4TSLGQ5ljho/mqdefault.jpg",
+      "date": "2026-12-22T18:30:15Z",
+      "views": 923,
+      "url": "https://www.youtube.com/watch?v=4TSLGQ5ljho",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
       "id": "D1FRHrMvxWM",
       "title": "¡EN NAKWON PODRÁS SER BUENO O MALVADO!",
       "channel": "ZombieZona",
@@ -537,6 +856,17 @@
       "views": 896,
       "url": "https://www.youtube.com/watch?v=D1FRHrMvxWM",
       "game": "낙원",
+      "plat": "YouTube"
+    },
+    {
+      "id": "EhD9-ARrk2s",
+      "title": "NEW ARC Raiders Solo Wall Breach Glitch Works Every Time 😱🎮",
+      "channel": "Viral hunter clips 🎯",
+      "thumb": "https://i.ytimg.com/vi/EhD9-ARrk2s/mqdefault.jpg",
+      "date": "2026-12-24T00:27:25Z",
+      "views": 887,
+      "url": "https://www.youtube.com/watch?v=EhD9-ARrk2s",
+      "game": "ARC레이더스",
       "plat": "YouTube"
     },
     {
@@ -573,6 +903,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "oK-g15zFfSQ",
+      "title": "MapleStory Classic Warrior Leveling Guide: Best Training Maps Lv 20-90 (Fighter, Page, Spearman)",
+      "channel": "CM3 · MapleStory Classic",
+      "thumb": "https://i.ytimg.com/vi/oK-g15zFfSQ/mqdefault.jpg",
+      "date": "2026-12-23T22:30:11Z",
+      "views": 789,
+      "url": "https://www.youtube.com/watch?v=oK-g15zFfSQ",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
       "id": "5TTRuaHsDVs",
       "title": "Maplestory classic - level 54 sin",
       "channel": "Toss",
@@ -606,6 +947,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "jdHwUdGm0_A",
+      "title": "【Blue Archive】Aishiteru 3 (part 2) • Zivilia #shorts",
+      "channel": "Kai sensei",
+      "thumb": "https://i.ytimg.com/vi/jdHwUdGm0_A/mqdefault.jpg",
+      "date": "2026-12-24T01:30:16Z",
+      "views": 742,
+      "url": "https://www.youtube.com/watch?v=jdHwUdGm0_A",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
       "id": "7q_lspC8eDg",
       "title": "I got my build workiiiing | 1.0 release! | 18+ Vtuber | @themetalbun",
       "channel": "Jake, The Metal Bun",
@@ -614,6 +966,28 @@
       "views": 734,
       "url": "https://www.youtube.com/watch?v=7q_lspC8eDg",
       "game": "EOTU",
+      "plat": "YouTube"
+    },
+    {
+      "id": "L5z_3T3MckU",
+      "title": "🔴 [LIVE] Farmando armas, módulos e itens | The First Descendant",
+      "channel": "Gameplayrickk",
+      "thumb": "https://i.ytimg.com/vi/L5z_3T3MckU/mqdefault.jpg",
+      "date": "2026-12-24T04:49:10Z",
+      "views": 723,
+      "url": "https://www.youtube.com/watch?v=L5z_3T3MckU",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "RYpWRqComWE",
+      "title": "This is Why I Love Arc Raiders...",
+      "channel": "Heddake",
+      "thumb": "https://i.ytimg.com/vi/RYpWRqComWE/mqdefault.jpg",
+      "date": "2026-12-24T00:14:07Z",
+      "views": 721,
+      "url": "https://www.youtube.com/watch?v=RYpWRqComWE",
+      "game": "ARC레이더스",
       "plat": "YouTube"
     },
     {
@@ -650,6 +1024,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "yCC2grRQCQI",
+      "title": "🔴 CS RANK PUSH TO GRANDMASTER🔥 | FREE FIRE LIVE | INF NEXON #infnexon #freefire #fflive #raistar",
+      "channel": "INF  NEXON",
+      "thumb": "https://i.ytimg.com/vi/yCC2grRQCQI/mqdefault.jpg",
+      "date": "2026-12-23T05:55:16Z",
+      "views": 667,
+      "url": "https://www.youtube.com/watch?v=yCC2grRQCQI",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
       "id": "U1erA354isw",
       "title": "Guia Del Laberinto de Paradox  - Dungeon Fighter Online",
       "channel": "Jonathan Lozada Gamer",
@@ -683,6 +1068,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "ERBW4zbdwWw",
+      "title": "Level 81 Bandit on day 3 of MapleStory Classic launch in Sleepywood #MapleStoryClassic #shorts",
+      "channel": "Henesys Times",
+      "thumb": "https://i.ytimg.com/vi/ERBW4zbdwWw/mqdefault.jpg",
+      "date": "2026-12-23T22:00:20Z",
+      "views": 558,
+      "url": "https://www.youtube.com/watch?v=ERBW4zbdwWw",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
       "id": "DyrScTXeVLI",
       "title": "FOR THE UNCS",
       "channel": "Pokelawls",
@@ -705,6 +1101,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "7hCZr_KPc7U",
+      "title": "【Blue Archive】Summer Sky&#39;s Promise | Guia completa del Minijuego!",
+      "channel": "Final Tenma",
+      "thumb": "https://i.ytimg.com/vi/7hCZr_KPc7U/mqdefault.jpg",
+      "date": "2026-12-24T00:49:43Z",
+      "views": 491,
+      "url": "https://www.youtube.com/watch?v=7hCZr_KPc7U",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
       "id": "ZOz5ChfpVpc",
       "title": "pop run 3d #poprun3d #poprun3dlive #youtubeshorts",
       "channel": "Nexon Gaming",
@@ -724,6 +1131,17 @@
       "views": 465,
       "url": "https://www.youtube.com/watch?v=SV2G5idlPnA",
       "game": "서든어택",
+      "plat": "YouTube"
+    },
+    {
+      "id": "ZE_p3047grs",
+      "title": "Vindictus: Defying Fate - Noctia Character Trailer 4k",
+      "channel": "QWE Outfits",
+      "thumb": "https://i.ytimg.com/vi/ZE_p3047grs/mqdefault.jpg",
+      "date": "2026-12-23T15:00:25Z",
+      "views": 450,
+      "url": "https://www.youtube.com/watch?v=ZE_p3047grs",
+      "game": "빈디커스",
       "plat": "YouTube"
     },
     {
@@ -789,6 +1207,17 @@
       "date": "2026-12-22T03:55:27Z",
       "views": 380,
       "url": "https://www.youtube.com/watch?v=C9qJZ9vgrTY",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "p2Z6DgzhigI",
+      "title": "He brought ONLY a hairpin into ARC Raiders?!#ARCRaiders #Stratzao #GamingClips #FunnyMoments",
+      "channel": "Stratzao",
+      "thumb": "https://i.ytimg.com/vi/p2Z6DgzhigI/mqdefault.jpg",
+      "date": "2026-12-24T02:06:49Z",
+      "views": 368,
+      "url": "https://www.youtube.com/watch?v=p2Z6DgzhigI",
       "game": "ARC레이더스",
       "plat": "YouTube"
     },
@@ -881,6 +1310,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "PpqYhleYyE0",
+      "title": "Could YOU solve this lie detector?",
+      "channel": "xEldes",
+      "thumb": "https://i.ytimg.com/vi/PpqYhleYyE0/mqdefault.jpg",
+      "date": "2026-12-22T16:11:21Z",
+      "views": 335,
+      "url": "https://www.youtube.com/watch?v=PpqYhleYyE0",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
       "id": "C8xKhDNf2B0",
       "title": "Scythe Stances &amp; Spirit Summons! | Vindictus: Defying Fate – Noctia Character Trailer",
       "channel": "Isengdude GAME",
@@ -888,6 +1328,17 @@
       "date": "2026-12-23T02:36:27Z",
       "views": 333,
       "url": "https://www.youtube.com/watch?v=C8xKhDNf2B0",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "LkaMRXKYArE",
+      "title": "PESSOAL ACHOU QUE TINHAM CENSURADO O JOGO",
+      "channel": "RebornIP Games",
+      "thumb": "https://i.ytimg.com/vi/LkaMRXKYArE/mqdefault.jpg",
+      "date": "2026-12-24T01:00:14Z",
+      "views": 330,
+      "url": "https://www.youtube.com/watch?v=LkaMRXKYArE",
       "game": "빈디커스",
       "plat": "YouTube"
     },
@@ -947,6 +1398,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "VrOuImjaLJk",
+      "title": "MEET NOCTIA NEW HEROIC CHARACTER IN VINDICTUS IS 🔥🥶📈 #gamingshorts#viralshorts #viral #ytshorts",
+      "channel": "Orange gang Gaming ",
+      "thumb": "https://i.ytimg.com/vi/VrOuImjaLJk/mqdefault.jpg",
+      "date": "2026-12-24T02:56:41Z",
+      "views": 272,
+      "url": "https://www.youtube.com/watch?v=VrOuImjaLJk",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
       "id": "Xpy0lGpq_vM",
       "title": "It&#39;s sudden attack",
       "channel": "iCentury",
@@ -1002,6 +1464,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "1dxd-jaI0g8",
+      "title": "AHOY!!!  - Act 2 Vol 2 Ch 1 Story Playthrough【Blue Archive】",
+      "channel": "Ruka Archive",
+      "thumb": "https://i.ytimg.com/vi/1dxd-jaI0g8/mqdefault.jpg",
+      "date": "2026-12-24T00:14:25Z",
+      "views": 257,
+      "url": "https://www.youtube.com/watch?v=1dxd-jaI0g8",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
       "id": "OTRkGCDm6Fw",
       "title": "this viral SHERU BHAI game is INSANE ",
       "channel": "NEXON GAMING",
@@ -1032,6 +1505,17 @@
       "views": 235,
       "url": "https://www.youtube.com/watch?v=gA3oj3buJHg",
       "game": "마비노기",
+      "plat": "YouTube"
+    },
+    {
+      "id": "y5ytcAcz40k",
+      "title": "The First Descendant - Colosseum-A - My Feedback",
+      "channel": "Low Budget Gaming",
+      "thumb": "https://i.ytimg.com/vi/y5ytcAcz40k/mqdefault.jpg",
+      "date": "2026-12-24T03:22:28Z",
+      "views": 233,
+      "url": "https://www.youtube.com/watch?v=y5ytcAcz40k",
+      "game": "퍼디",
       "plat": "YouTube"
     },
     {
@@ -1079,6 +1563,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "M4z87xFtxyc",
+      "title": "Será que conseguimos enfrentar o primeiro Colosso? | THE FIRST DESCENDANT  | AO VIVO.",
+      "channel": "Grun",
+      "thumb": "https://i.ytimg.com/vi/M4z87xFtxyc/mqdefault.jpg",
+      "date": "2026-12-24T01:35:29Z",
+      "views": 225,
+      "url": "https://www.youtube.com/watch?v=M4z87xFtxyc",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
       "id": "EyJJi3tG2Io",
       "title": "Maplestory!",
       "channel": "Kim",
@@ -1101,6 +1596,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "MjqDhc-aAr8",
+      "title": "|| kosaka wakamo || blue archive //",
+      "channel": "Ranz_Edit",
+      "thumb": "https://i.ytimg.com/vi/MjqDhc-aAr8/mqdefault.jpg",
+      "date": "2026-12-24T01:54:22Z",
+      "views": 211,
+      "url": "https://www.youtube.com/watch?v=MjqDhc-aAr8",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
       "id": "p_AoB9QBo8E",
       "title": "ARC Raiders: How to WIN the WAR Against the CUSA MAFIA 😂🐧",
       "channel": "SpicyDingle",
@@ -1108,6 +1614,28 @@
       "date": "2026-12-23T04:00:23Z",
       "views": 204,
       "url": "https://www.youtube.com/watch?v=p_AoB9QBo8E",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "-uC_8zvJiAM",
+      "title": "BEST Free Arc Raiders Hack | Arc Raiders Silent Aim | Arc Raiders Spoofer | Latest",
+      "channel": "Antonio Netho",
+      "thumb": "https://i.ytimg.com/vi/-uC_8zvJiAM/mqdefault.jpg",
+      "date": "2026-12-24T02:17:40Z",
+      "views": 203,
+      "url": "https://www.youtube.com/watch?v=-uC_8zvJiAM",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "H107VWe7x6c",
+      "title": "[Working] Arc Raiders Aimbot | Arc Raiders Hack PC / Arc Raiders ESP | Updated 2027",
+      "channel": "Donw Tonw",
+      "thumb": "https://i.ytimg.com/vi/H107VWe7x6c/mqdefault.jpg",
+      "date": "2026-12-24T02:53:51Z",
+      "views": 200,
+      "url": "https://www.youtube.com/watch?v=H107VWe7x6c",
       "game": "ARC레이더스",
       "plat": "YouTube"
     },
@@ -1156,6 +1684,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "Za6mTwl6xmM",
+      "title": "blue archive",
+      "channel": "afaq 2327",
+      "thumb": "https://i.ytimg.com/vi/Za6mTwl6xmM/mqdefault.jpg",
+      "date": "2026-12-24T01:07:07Z",
+      "views": 188,
+      "url": "https://www.youtube.com/watch?v=Za6mTwl6xmM",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "oKuOGmh7aD0",
+      "title": "🔴 IMPERADOR HOJE! 😱 | DESAFIOS &#39;TRIALS&#39; e FRAGATA? | ARC Raiders",
+      "channel": "Markinho Lima Games",
+      "thumb": "https://i.ytimg.com/vi/oKuOGmh7aD0/mqdefault.jpg",
+      "date": "2026-12-24T02:14:05Z",
+      "views": 186,
+      "url": "https://www.youtube.com/watch?v=oKuOGmh7aD0",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
       "id": "UJ_HMA9j6rk",
       "title": "Frag Movie Vol.1 By gasman [Sudden Attack Zero Point]",
       "channel": "Gasplays",
@@ -1178,6 +1728,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "XGUGBYk13r4",
+      "title": "🔴 Can I Get More Than 1 Colosseum Win? :D // The First Descendant",
+      "channel": "ɢɢDebon 😎",
+      "thumb": "https://i.ytimg.com/vi/XGUGBYk13r4/mqdefault.jpg",
+      "date": "2026-12-24T01:04:10Z",
+      "views": 182,
+      "url": "https://www.youtube.com/watch?v=XGUGBYk13r4",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "ktngn-7U-zA",
+      "title": "Maple Claws&#39; Gift Box: Catch the Delinquent Rudolph | MapleStory Classic #shorts",
+      "channel": "Mesos Watch",
+      "thumb": "https://i.ytimg.com/vi/ktngn-7U-zA/mqdefault.jpg",
+      "date": "2026-12-22T18:00:19Z",
+      "views": 173,
+      "url": "https://www.youtube.com/watch?v=ktngn-7U-zA",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
       "id": "iBjrA7lDz6s",
       "title": "Minecraft Podcast Edit: SenpaiSpider Talk Goes Crazy 💀 | Nexon",
       "channel": "Nexon_Ind",
@@ -1197,6 +1769,39 @@
       "views": 161,
       "url": "https://www.youtube.com/watch?v=6onjMNBka3M",
       "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
+      "id": "X83JPE8Q1Fc",
+      "title": "[Undetected] Free Arc Raiders Hack | Arc Raiders Hack 2027 | Arc Raiders Cheat Download | Full Guide",
+      "channel": "fazhan a nawas",
+      "thumb": "https://i.ytimg.com/vi/X83JPE8Q1Fc/mqdefault.jpg",
+      "date": "2026-12-24T01:23:00Z",
+      "views": 161,
+      "url": "https://www.youtube.com/watch?v=X83JPE8Q1Fc",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "_f-8888O9wo",
+      "title": "[2027] Arc Raiders Wallhack / Arc Raiders ESP / Arc Raiders Spoofer / Download",
+      "channel": "AKG Akshit gamer",
+      "thumb": "https://i.ytimg.com/vi/_f-8888O9wo/mqdefault.jpg",
+      "date": "2026-12-24T00:22:29Z",
+      "views": 161,
+      "url": "https://www.youtube.com/watch?v=_f-8888O9wo",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "Y2Y7ZjgwcX0",
+      "title": "Delia is definitely a main🌟 ##vindictusdefyingfate #Delia #gameplay #gaming",
+      "channel": "King Gamezz87 ",
+      "thumb": "https://i.ytimg.com/vi/Y2Y7ZjgwcX0/mqdefault.jpg",
+      "date": "2026-12-24T00:47:11Z",
+      "views": 161,
+      "url": "https://www.youtube.com/watch?v=Y2Y7ZjgwcX0",
+      "game": "빈디커스",
       "plat": "YouTube"
     },
     {
@@ -1310,6 +1915,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "OTXKNbEgpN8",
+      "title": "[Latest] Arc Raiders Aimbot - Arc Raiders ESP - Free Arc Raiders Hack",
+      "channel": "Aatib Shaikh &#10;",
+      "thumb": "https://i.ytimg.com/vi/OTXKNbEgpN8/mqdefault.jpg",
+      "date": "2026-12-24T05:10:54Z",
+      "views": 160,
+      "url": "https://www.youtube.com/watch?v=OTXKNbEgpN8",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
       "id": "X0UNwGdRKeU",
       "title": "[Blue Archive]  สอบประมวล กล่องฟ้า + เนื้อหาบทโอดิสซีต่อ",
       "channel": "Sa-ru-to",
@@ -1354,6 +1970,61 @@
       "plat": "YouTube"
     },
     {
+      "id": "AFJcsCy5FTY",
+      "title": "|| Iochi mari || blue archive ||",
+      "channel": "Ranz_Edit",
+      "thumb": "https://i.ytimg.com/vi/AFJcsCy5FTY/mqdefault.jpg",
+      "date": "2026-12-24T02:44:42Z",
+      "views": 142,
+      "url": "https://www.youtube.com/watch?v=AFJcsCy5FTY",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "szKlQe2ZFLU",
+      "title": "Maplestory!",
+      "channel": "Kim",
+      "thumb": "https://i.ytimg.com/vi/szKlQe2ZFLU/mqdefault.jpg",
+      "date": "2026-12-23T20:41:01Z",
+      "views": 138,
+      "url": "https://www.youtube.com/watch?v=szKlQe2ZFLU",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
+      "id": "-pWjfExkb3I",
+      "title": "ARC RAIDERS PANDOLA PASS",
+      "channel": "Limber Farm64",
+      "thumb": "https://i.ytimg.com/vi/-pWjfExkb3I/mqdefault.jpg",
+      "date": "2026-12-24T03:42:36Z",
+      "views": 136,
+      "url": "https://www.youtube.com/watch?v=-pWjfExkb3I",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "PnoB_AIEQ5g",
+      "title": "THE FIRST BERSERKER: KHAZAN #3 | ¡Despues de Viper, comienza un nuevo desafio! ⚔️ 🔥",
+      "channel": "Mortal Assassin24",
+      "thumb": "https://i.ytimg.com/vi/PnoB_AIEQ5g/mqdefault.jpg",
+      "date": "2026-12-24T00:25:15Z",
+      "views": 134,
+      "url": "https://www.youtube.com/watch?v=PnoB_AIEQ5g",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "lE_Xkt8HSIk",
+      "title": "Why Nexon Needs Elite Mobs on Normal Maps | MapleStory Classic #Shorts",
+      "channel": "CM3 · MapleStory Classic",
+      "thumb": "https://i.ytimg.com/vi/lE_Xkt8HSIk/mqdefault.jpg",
+      "date": "2026-12-24T03:42:23Z",
+      "views": 132,
+      "url": "https://www.youtube.com/watch?v=lE_Xkt8HSIk",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
       "id": "EMNkVGUkg2U",
       "title": "How RATTING The LOCKED GATE Made Me RICH In ARC Raiders...",
       "channel": "AngeloNiquan ",
@@ -1395,6 +2066,17 @@
       "views": 127,
       "url": "https://www.youtube.com/watch?v=oezOkDJM8Tg",
       "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "3tkZqF63sNs",
+      "title": "ACID IS WAY TOO OP IN THIS GAME 😂💀 #soulslike#thefirstberserkerkhazan #khazan #bossfight #gaming",
+      "channel": "onlydmoney81",
+      "thumb": "https://i.ytimg.com/vi/3tkZqF63sNs/mqdefault.jpg",
+      "date": "2026-12-24T00:00:35Z",
+      "views": 124,
+      "url": "https://www.youtube.com/watch?v=3tkZqF63sNs",
+      "game": "카잔",
       "plat": "YouTube"
     },
     {
@@ -1483,6 +2165,17 @@
       "views": 108,
       "url": "https://www.youtube.com/watch?v=uxuilEHS6T0",
       "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "kRTkJLJAZb0",
+      "title": "This Player Gets 0 EXP in 10 Seconds | MapleStory Classic #Shorts",
+      "channel": "CM3 · MapleStory Classic",
+      "thumb": "https://i.ytimg.com/vi/kRTkJLJAZb0/mqdefault.jpg",
+      "date": "2026-12-24T03:59:39Z",
+      "views": 107,
+      "url": "https://www.youtube.com/watch?v=kRTkJLJAZb0",
+      "game": "메이플",
       "plat": "YouTube"
     },
     {
@@ -1629,6 +2322,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "3gYKNk5Ndo8",
+      "title": "Chaos First descendant back at it",
+      "channel": "Bunny Lover ",
+      "thumb": "https://i.ytimg.com/vi/3gYKNk5Ndo8/mqdefault.jpg",
+      "date": "2026-12-24T01:12:28Z",
+      "views": 83,
+      "url": "https://www.youtube.com/watch?v=3gYKNk5Ndo8",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "n2R749tVaUI",
+      "title": "🔥 ⚔️ | KHazan: The First Berserker – Day 9 | Hindi Live",
+      "channel": "XTYLISHGAMING",
+      "thumb": "https://i.ytimg.com/vi/n2R749tVaUI/mqdefault.jpg",
+      "date": "2026-12-24T00:27:00Z",
+      "views": 82,
+      "url": "https://www.youtube.com/watch?v=n2R749tVaUI",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
       "id": "eE7qVelQ2GA",
       "title": "🔴 SUNDAY SPECIAL LIVE🔥X | FREE FIRE LIVE | INF NEXON #infnexon #freefire #fflive #raistar",
       "channel": "INF  NEXON",
@@ -1637,6 +2352,17 @@
       "views": 79,
       "url": "https://www.youtube.com/watch?v=eE7qVelQ2GA",
       "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
+      "id": "bJQwQ8PRUbQ",
+      "title": "Blue Archive: Kei IF Memorial — &quot;That Was a Bug!&quot; 🎮",
+      "channel": "Espressou Hobby",
+      "thumb": "https://i.ytimg.com/vi/bJQwQ8PRUbQ/mqdefault.jpg",
+      "date": "2026-12-24T01:02:34Z",
+      "views": 79,
+      "url": "https://www.youtube.com/watch?v=bJQwQ8PRUbQ",
+      "game": "블루아카이브",
       "plat": "YouTube"
     },
     {
@@ -1673,6 +2399,39 @@
       "plat": "YouTube"
     },
     {
+      "id": "-zASaCnDHTs",
+      "title": "VINDICTUS: DEFYING FATE - TUDO QUE VOCÊ PRECISA SABER SOBRE O JOGO! HISTÓRIAS, PERSONAGENS E MAIS!",
+      "channel": "Na Sala Play",
+      "thumb": "https://i.ytimg.com/vi/-zASaCnDHTs/mqdefault.jpg",
+      "date": "2026-12-23T20:00:10Z",
+      "views": 73,
+      "url": "https://www.youtube.com/watch?v=-zASaCnDHTs",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "QMBwFa-Px28",
+      "title": "Vindictus: Defying Fate, SERIUSAN BAHAYA?! 😳 #shorts",
+      "channel": "Raiden Playlab",
+      "thumb": "https://i.ytimg.com/vi/QMBwFa-Px28/mqdefault.jpg",
+      "date": "2026-12-24T03:00:32Z",
+      "views": 72,
+      "url": "https://www.youtube.com/watch?v=QMBwFa-Px28",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "xdqc_27Cgto",
+      "title": "Where&#39;s the consistency?",
+      "channel": "Cookeyjar's Gaming Shenanigans",
+      "thumb": "https://i.ytimg.com/vi/xdqc_27Cgto/mqdefault.jpg",
+      "date": "2026-12-23T04:58:09Z",
+      "views": 71,
+      "url": "https://www.youtube.com/watch?v=xdqc_27Cgto",
+      "game": "DNF",
+      "plat": "YouTube"
+    },
+    {
       "id": "-oCbAAeA5RU",
       "title": "The first Berserker Khazan Ozma #metal",
       "channel": "The Lord of the Lores Songs",
@@ -1692,6 +2451,28 @@
       "views": 68,
       "url": "https://www.youtube.com/watch?v=77xWBeW-YHQ",
       "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "ulJ2BOYlMis",
+      "title": "Why I Love PvE in ARC Raiders (№3)",
+      "channel": "Keepyrr",
+      "thumb": "https://i.ytimg.com/vi/ulJ2BOYlMis/mqdefault.jpg",
+      "date": "2026-12-24T01:00:21Z",
+      "views": 68,
+      "url": "https://www.youtube.com/watch?v=ulJ2BOYlMis",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "1pttCMA3l-8",
+      "title": "HE MADE THE BOSS KILL HIMSELF 💀#EmbersOfTheUncrowned",
+      "channel": "Fireplay",
+      "thumb": "https://i.ytimg.com/vi/1pttCMA3l-8/mqdefault.jpg",
+      "date": "2026-12-22T23:07:11Z",
+      "views": 67,
+      "url": "https://www.youtube.com/watch?v=1pttCMA3l-8",
+      "game": "EOTU",
       "plat": "YouTube"
     },
     {
@@ -1750,6 +2531,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "_b_XDcX8R5I",
+      "title": "THE FIRST DESCENDANT - MDT Livestream 365.2 - Dia wants to know if you&#39;ve been naughty or nice",
+      "channel": "Carbonor",
+      "thumb": "https://i.ytimg.com/vi/_b_XDcX8R5I/mqdefault.jpg",
+      "date": "2026-12-24T02:48:07Z",
+      "views": 57,
+      "url": "https://www.youtube.com/watch?v=_b_XDcX8R5I",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "bvkG6etSqlc",
+      "title": "Taking on the Golem in a Veteran Dungeon #shorts",
+      "channel": "DuoTheDouble",
+      "thumb": "https://i.ytimg.com/vi/bvkG6etSqlc/mqdefault.jpg",
+      "date": "2026-12-24T03:11:31Z",
+      "views": 57,
+      "url": "https://www.youtube.com/watch?v=bvkG6etSqlc",
+      "game": "마비노기",
+      "plat": "YouTube"
+    },
+    {
       "id": "w2mc8oHacBo",
       "title": "Going From Wagyu To McDonald&#39;s In MapleStory",
       "channel": "Smoke909TV",
@@ -1769,6 +2572,17 @@
       "views": 56,
       "url": "https://www.youtube.com/watch?v=oDF48TduG3Y",
       "game": "낙원",
+      "plat": "YouTube"
+    },
+    {
+      "id": "Q8vbSHjH0-g",
+      "title": "[ Sudden Attack ] RANK (CROSSPORT) | Biệt Đội Thần Tốc",
+      "channel": "MC Nguyena9",
+      "thumb": "https://i.ytimg.com/vi/Q8vbSHjH0-g/mqdefault.jpg",
+      "date": "2026-12-23T01:00:17Z",
+      "views": 56,
+      "url": "https://www.youtube.com/watch?v=Q8vbSHjH0-g",
+      "game": "서든어택",
       "plat": "YouTube"
     },
     {
@@ -1802,6 +2616,39 @@
       "views": 53,
       "url": "https://www.youtube.com/watch?v=mCjLZvTZRQg",
       "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "CRq_WGfHtkI",
+      "title": "IS THE 93R GOOD NOW? #thefinals #thefinalsgamme #embark #thefinalsgameplay #fyp",
+      "channel": "Turt1et1me",
+      "thumb": "https://i.ytimg.com/vi/CRq_WGfHtkI/mqdefault.jpg",
+      "date": "2026-12-23T01:29:30Z",
+      "views": 53,
+      "url": "https://www.youtube.com/watch?v=CRq_WGfHtkI",
+      "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
+      "id": "kIppwOv9TEs",
+      "title": "Skyway Stadium Sword season 11 #gaming #thefinals #embark #season11 #swordgameplay #funny #fyp",
+      "channel": "Bean_Spud",
+      "thumb": "https://i.ytimg.com/vi/kIppwOv9TEs/mqdefault.jpg",
+      "date": "2026-12-22T16:56:50Z",
+      "views": 51,
+      "url": "https://www.youtube.com/watch?v=kIppwOv9TEs",
+      "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
+      "id": "4rD9SgmKj6I",
+      "title": "We Are The FIRST DESCENDANT",
+      "channel": "Sirbane's Gaming",
+      "thumb": "https://i.ytimg.com/vi/4rD9SgmKj6I/mqdefault.jpg",
+      "date": "2026-12-24T02:50:19Z",
+      "views": 49,
+      "url": "https://www.youtube.com/watch?v=4rD9SgmKj6I",
+      "game": "퍼디",
       "plat": "YouTube"
     },
     {
@@ -1901,6 +2748,28 @@
       "views": 43,
       "url": "https://www.youtube.com/watch?v=Ig9dKNPDLF4",
       "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "qgOthAQ2UNc",
+      "title": "I Was Here 8 Hours Ago | Zenith vs Windia | MapleStory Classic World Animation",
+      "channel": "ZaatarBolt",
+      "thumb": "https://i.ytimg.com/vi/qgOthAQ2UNc/mqdefault.jpg",
+      "date": "2026-12-23T21:02:39Z",
+      "views": 41,
+      "url": "https://www.youtube.com/watch?v=qgOthAQ2UNc",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
+      "id": "Z3wiX0Fn2Zo",
+      "title": "30 minutes up the Forest of Patience, one slip in MapleStory Classic #MapleStoryClassic #shorts",
+      "channel": "Henesys Times",
+      "thumb": "https://i.ytimg.com/vi/Z3wiX0Fn2Zo/mqdefault.jpg",
+      "date": "2026-12-24T02:00:56Z",
+      "views": 40,
+      "url": "https://www.youtube.com/watch?v=Z3wiX0Fn2Zo",
+      "game": "메이플",
       "plat": "YouTube"
     },
     {
@@ -2036,6 +2905,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "-Oqqpb7EsAE",
+      "title": "The Game Awards 2026 | Exodus,Valorant:Operation Nightfall,Clutch,Vindictus:Defying Fate | 10ª Parte",
+      "channel": "JefoteAlejandro",
+      "thumb": "https://i.ytimg.com/vi/-Oqqpb7EsAE/mqdefault.jpg",
+      "date": "2026-12-23T17:00:00Z",
+      "views": 33,
+      "url": "https://www.youtube.com/watch?v=-Oqqpb7EsAE",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
       "id": "u1tVolQaQmY",
       "title": "3rd Job Is Coming… &quot;Eventually&quot; 😤 Every Rumor Checked | MapleStory Classic World F.M. Rumors",
       "channel": "SirJuniorFM",
@@ -2088,6 +2968,17 @@
       "views": 28,
       "url": "https://www.youtube.com/watch?v=nEs6pDah7Uk",
       "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "fq_DBNRJhqs",
+      "title": "DFO Hitman Venus Farm #dfo #games #gaming #anime #gameplay #dungeonfighteronline",
+      "channel": "Largo",
+      "thumb": "https://i.ytimg.com/vi/fq_DBNRJhqs/mqdefault.jpg",
+      "date": "2026-12-22T06:05:16Z",
+      "views": 28,
+      "url": "https://www.youtube.com/watch?v=fq_DBNRJhqs",
+      "game": "DNF",
       "plat": "YouTube"
     },
     {
@@ -2223,6 +3114,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "_RMzPaFwYvg",
+      "title": "Your Level 90 Friend Is Eating Your EXP | MapleStory Classic #Shorts",
+      "channel": "CM3 · MapleStory Classic",
+      "thumb": "https://i.ytimg.com/vi/_RMzPaFwYvg/mqdefault.jpg",
+      "date": "2026-12-24T04:02:33Z",
+      "views": 20,
+      "url": "https://www.youtube.com/watch?v=_RMzPaFwYvg",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
+      "id": "FNJvoN5j13g",
+      "title": "The First Descendant 145",
+      "channel": "Millenia Williams",
+      "thumb": "https://i.ytimg.com/vi/FNJvoN5j13g/mqdefault.jpg",
+      "date": "2026-12-24T01:33:51Z",
+      "views": 20,
+      "url": "https://www.youtube.com/watch?v=FNJvoN5j13g",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
       "id": "DtRCsGCTrV4",
       "title": "LIVE #698 : The First Descendant : Donate ได้แล้ว เพราะมี Hiw Do",
       "channel": "Aobchoey",
@@ -2300,6 +3213,17 @@
       "plat": "YouTube"
     },
     {
+      "id": "db7KGEgnV8Q",
+      "title": "Arc Raiders-XMAS MUSIC EPISODES[GG Clan]-EP:684 #funny #arcraiders #gaming #fortnite #sleep",
+      "channel": "Glizzy Gangster",
+      "thumb": "https://i.ytimg.com/vi/db7KGEgnV8Q/mqdefault.jpg",
+      "date": "2026-12-24T04:00:17Z",
+      "views": 17,
+      "url": "https://www.youtube.com/watch?v=db7KGEgnV8Q",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
       "id": "49RLd0onECE",
       "title": "The firts Berserker KHAZAN",
       "channel": "OBITOxp",
@@ -2319,6 +3243,28 @@
       "views": 16,
       "url": "https://www.youtube.com/watch?v=p9PVWUWdTfg",
       "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "t3kpv0lKZ2Q",
+      "title": "Maplestory End Game Loot Rooms Week 50",
+      "channel": "de_it_y",
+      "thumb": "https://i.ytimg.com/vi/t3kpv0lKZ2Q/mqdefault.jpg",
+      "date": "2026-12-23T23:34:59Z",
+      "views": 16,
+      "url": "https://www.youtube.com/watch?v=t3kpv0lKZ2Q",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
+      "id": "yfgB0DkwOCE",
+      "title": "Dungeon Fighter Online Beta - Gameplay (+Gurk) 12 {EN}",
+      "channel": "Templayer",
+      "thumb": "https://i.ytimg.com/vi/yfgB0DkwOCE/mqdefault.jpg",
+      "date": "2026-12-23T07:05:29Z",
+      "views": 16,
+      "url": "https://www.youtube.com/watch?v=yfgB0DkwOCE",
+      "game": "DNF",
       "plat": "YouTube"
     },
     {
@@ -2363,6 +3309,28 @@
       "views": 15,
       "url": "https://www.youtube.com/watch?v=Ly6WSFcPKqI",
       "game": "카트라이더",
+      "plat": "YouTube"
+    },
+    {
+      "id": "5Gqlfv617XE",
+      "title": "La beta de Vindictus: Defying Fate trae un solo fin de semana",
+      "channel": "Gamer de Domingo",
+      "thumb": "https://i.ytimg.com/vi/5Gqlfv617XE/mqdefault.jpg",
+      "date": "2026-12-23T21:43:45Z",
+      "views": 15,
+      "url": "https://www.youtube.com/watch?v=5Gqlfv617XE",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "zUiY01ZT8v0",
+      "title": "DFO Hitman Raids Farm #dfo #games #gaming #anime #gameplay #dungeonfighteronline",
+      "channel": "Largo",
+      "thumb": "https://i.ytimg.com/vi/zUiY01ZT8v0/mqdefault.jpg",
+      "date": "2026-12-23T06:00:56Z",
+      "views": 15,
+      "url": "https://www.youtube.com/watch?v=zUiY01ZT8v0",
+      "game": "DNF",
       "plat": "YouTube"
     },
     {
@@ -2586,6 +3554,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "9NxSiWUzE2Y",
+      "title": "The First Descendant- farm 15k de calibers",
+      "channel": "Avatar Junior",
+      "thumb": "https://i.ytimg.com/vi/9NxSiWUzE2Y/mqdefault.jpg",
+      "date": "2026-12-24T01:20:53Z",
+      "views": 10,
+      "url": "https://www.youtube.com/watch?v=9NxSiWUzE2Y",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "WRfsSB0fyXI",
+      "title": "#speedpaint #mabinogi",
+      "channel": "minbeans",
+      "thumb": "https://i.ytimg.com/vi/WRfsSB0fyXI/mqdefault.jpg",
+      "date": "2026-12-23T18:00:48Z",
+      "views": 10,
+      "url": "https://www.youtube.com/watch?v=WRfsSB0fyXI",
+      "game": "마비노기",
+      "plat": "YouTube"
+    },
+    {
       "id": "SiFt9jdi0AM",
       "title": "SHE&#39;S POSSESSED?! 😨 This Fight Just Got DARK | First Berserker: Khazan CHAPTER 8 LIVE",
       "channel": "Sinisterio Gaming YT",
@@ -2674,6 +3664,28 @@
       "plat": "YouTube"
     },
     {
+      "id": "9NG9G0MaotU",
+      "title": "Ca commence Vindictus Defaying Fate Beta ouverte",
+      "channel": "Didz",
+      "thumb": "https://i.ytimg.com/vi/9NG9G0MaotU/mqdefault.jpg",
+      "date": "2026-12-23T21:09:18Z",
+      "views": 8,
+      "url": "https://www.youtube.com/watch?v=9NG9G0MaotU",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "WHF8dk-adIQ",
+      "title": "7 ความจริงที่ค่ายไม่บอกก่อนเล่นเซิร์ฟ SEA! | Mabinogi Mobile",
+      "channel": "LAz | DATA",
+      "thumb": "https://i.ytimg.com/vi/WHF8dk-adIQ/mqdefault.jpg",
+      "date": "2026-12-23T12:00:24Z",
+      "views": 8,
+      "url": "https://www.youtube.com/watch?v=WHF8dk-adIQ",
+      "game": "마비노기",
+      "plat": "YouTube"
+    },
+    {
       "id": "gkPWVooR4rI",
       "title": "🎮 Grinding Is Boring Lah… No GFA Drop, Can Drop Some Kumbis Instead? 😂🍀",
       "channel": "SherryPlayLah",
@@ -2737,6 +3749,28 @@
       "views": 7,
       "url": "https://www.youtube.com/watch?v=gcnyX_3jy9U",
       "game": "카트라이더",
+      "plat": "YouTube"
+    },
+    {
+      "id": "yVhmWzFVibA",
+      "title": "3★ Kasumi (Swimsuit) | Full Summon Animation | Blue Archive",
+      "channel": "ThaiGameGuide",
+      "thumb": "https://i.ytimg.com/vi/yVhmWzFVibA/mqdefault.jpg",
+      "date": "2026-12-24T02:17:52Z",
+      "views": 7,
+      "url": "https://www.youtube.com/watch?v=yVhmWzFVibA",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "R8H_q7zt0es",
+      "title": "Mabinogi - Daily Streams for Spooktober - #18",
+      "channel": "Paden Sturtevant",
+      "thumb": "https://i.ytimg.com/vi/R8H_q7zt0es/mqdefault.jpg",
+      "date": "2026-12-23T14:00:27Z",
+      "views": 7,
+      "url": "https://www.youtube.com/watch?v=R8H_q7zt0es",
+      "game": "마비노기",
       "plat": "YouTube"
     },
     {
@@ -2806,6 +3840,39 @@
       "plat": "YouTube"
     },
     {
+      "id": "4S9iTJgXjyM",
+      "title": "GMS Is The Slowest Progressing Server Ever",
+      "channel": "Smoke909TV",
+      "thumb": "https://i.ytimg.com/vi/4S9iTJgXjyM/mqdefault.jpg",
+      "date": "2026-12-24T05:05:02Z",
+      "views": 6,
+      "url": "https://www.youtube.com/watch?v=4S9iTJgXjyM",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
+      "id": "esOKq0AAATw",
+      "title": "SUDDEN ATTACK BRASIL 2026  MIX [FRONTLINE GOAT]",
+      "channel": "Cavani SA ",
+      "thumb": "https://i.ytimg.com/vi/esOKq0AAATw/mqdefault.jpg",
+      "date": "2026-12-23T11:41:30Z",
+      "views": 6,
+      "url": "https://www.youtube.com/watch?v=esOKq0AAATw",
+      "game": "서든어택",
+      "plat": "YouTube"
+    },
+    {
+      "id": "njCEnIu3ktY",
+      "title": "Dungeon Fighter Online Beta - Nahrávka (+Gurk) 12 {CZ}",
+      "channel": "Templayer",
+      "thumb": "https://i.ytimg.com/vi/njCEnIu3ktY/mqdefault.jpg",
+      "date": "2026-12-23T07:00:02Z",
+      "views": 6,
+      "url": "https://www.youtube.com/watch?v=njCEnIu3ktY",
+      "game": "DNF",
+      "plat": "YouTube"
+    },
+    {
       "id": "2ZtzdaKqp4U",
       "title": "Embark Studios admitted they couldn&#39;t keep up with ARC Raiders #arcraiders #arcraidersmeme",
       "channel": " Skycoach Arc Raiders Community",
@@ -2869,6 +3936,39 @@
       "views": 5,
       "url": "https://www.youtube.com/watch?v=2V-xi3YY34A",
       "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "ZwYgEXqocx0",
+      "title": "The White Lady of Perion: MapleStory&#39;s Oldest Ghost Story | MapleStory Classic #shorts",
+      "channel": "Mesos Watch",
+      "thumb": "https://i.ytimg.com/vi/ZwYgEXqocx0/mqdefault.jpg",
+      "date": "2026-12-24T02:00:19Z",
+      "views": 5,
+      "url": "https://www.youtube.com/watch?v=ZwYgEXqocx0",
+      "game": "메이플",
+      "plat": "YouTube"
+    },
+    {
+      "id": "4vD9gBE41ZE",
+      "title": "Vindictus 2026 12 23   17 29 55 03",
+      "channel": "Dobrin Dobrev",
+      "thumb": "https://i.ytimg.com/vi/4vD9gBE41ZE/mqdefault.jpg",
+      "date": "2026-12-23T15:36:16Z",
+      "views": 5,
+      "url": "https://www.youtube.com/watch?v=4vD9gBE41ZE",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "WgxBDoiLi54",
+      "title": "DFO Monk(F) and TideBreaker Progression Day 35",
+      "channel": "CCTurles",
+      "thumb": "https://i.ytimg.com/vi/WgxBDoiLi54/mqdefault.jpg",
+      "date": "2026-12-23T07:29:30Z",
+      "views": 5,
+      "url": "https://www.youtube.com/watch?v=WgxBDoiLi54",
+      "game": "DNF",
       "plat": "YouTube"
     },
     {
@@ -2990,6 +4090,39 @@
       "views": 4,
       "url": "https://www.youtube.com/watch?v=NLWnFeoc6q8",
       "game": "DNF",
+      "plat": "YouTube"
+    },
+    {
+      "id": "DHVp0R01Z8Y",
+      "title": "burger game 🍔🎯....#youtubeshorts #ronaldo #nexon #shorts",
+      "channel": "cartoon2.0",
+      "thumb": "https://i.ytimg.com/vi/DHVp0R01Z8Y/mqdefault.jpg",
+      "date": "2026-12-23T12:12:43Z",
+      "views": 4,
+      "url": "https://www.youtube.com/watch?v=DHVp0R01Z8Y",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
+      "id": "ncfgAq2Wcfo",
+      "title": "Vindictus NA - GM Coins SS6 เดือนที่7",
+      "channel": "Bodyto MYK",
+      "thumb": "https://i.ytimg.com/vi/ncfgAq2Wcfo/mqdefault.jpg",
+      "date": "2026-12-23T23:56:37Z",
+      "views": 4,
+      "url": "https://www.youtube.com/watch?v=ncfgAq2Wcfo",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "F6siAT1Y7FQ",
+      "title": "NAKWON: Last Paradise — Survive Ruined Seoul | Beta Test March 10, 2027",
+      "channel": "ROBLVX Gaming",
+      "thumb": "https://i.ytimg.com/vi/F6siAT1Y7FQ/mqdefault.jpg",
+      "date": "2026-12-23T08:50:09Z",
+      "views": 4,
+      "url": "https://www.youtube.com/watch?v=F6siAT1Y7FQ",
+      "game": "낙원",
       "plat": "YouTube"
     },
     {
@@ -3268,6 +4401,116 @@
       "plat": "YouTube"
     },
     {
+      "id": "6UfrbiQTTok",
+      "title": "Ghost Challenge! 👻 Can I Reach The Finish? 😱🔥 #Shorts",
+      "channel": "NEXON GAMING",
+      "thumb": "https://i.ytimg.com/vi/6UfrbiQTTok/mqdefault.jpg",
+      "date": "2026-12-23T14:30:19Z",
+      "views": 2,
+      "url": "https://www.youtube.com/watch?v=6UfrbiQTTok",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
+      "id": "c4VYdfc63YI",
+      "title": "I played viral SANPUA GAME ",
+      "channel": "NEXON GAMING",
+      "thumb": "https://i.ytimg.com/vi/c4VYdfc63YI/mqdefault.jpg",
+      "date": "2026-12-23T12:46:39Z",
+      "views": 2,
+      "url": "https://www.youtube.com/watch?v=c4VYdfc63YI",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
+      "id": "hIjg7Im09oU",
+      "title": "The First Berserker Khazan # 2",
+      "channel": "Diones Cardoso",
+      "thumb": "https://i.ytimg.com/vi/hIjg7Im09oU/mqdefault.jpg",
+      "date": "2026-12-24T01:37:34Z",
+      "views": 2,
+      "url": "https://www.youtube.com/watch?v=hIjg7Im09oU",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "FRuBL8DkGno",
+      "title": "LIVe Play The First Berserker Khazan ( ͡° ͜ʖ ͡°) Steam 2026 Pc portuguêsBrK2Parte#01",
+      "channel": "xXrafaelEsquadraoGamesliveXx",
+      "thumb": "https://i.ytimg.com/vi/FRuBL8DkGno/mqdefault.jpg",
+      "date": "2026-12-24T01:12:42Z",
+      "views": 2,
+      "url": "https://www.youtube.com/watch?v=FRuBL8DkGno",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "L7tUaGk4op4",
+      "title": "Embark Studios - Let It Breathe (Slowed)",
+      "channel": "HRQD",
+      "thumb": "https://i.ytimg.com/vi/L7tUaGk4op4/mqdefault.jpg",
+      "date": "2026-12-23T18:30:05Z",
+      "views": 2,
+      "url": "https://www.youtube.com/watch?v=L7tUaGk4op4",
+      "game": "엠바크",
+      "plat": "YouTube"
+    },
+    {
+      "id": "ONEBZzr5xy0",
+      "title": "ส่องอย่างเดียว - The First Descendant #highligh #livesteam #thefistdescendant",
+      "channel": "Metal Rockgamer",
+      "thumb": "https://i.ytimg.com/vi/ONEBZzr5xy0/mqdefault.jpg",
+      "date": "2026-12-24T04:18:46Z",
+      "views": 2,
+      "url": "https://www.youtube.com/watch?v=ONEBZzr5xy0",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "vZxkCTFUtIY",
+      "title": "ไอ้อ้วน - The First Descendant #highligh #livesteam #thefistdescendant",
+      "channel": "Metal Rockgamer",
+      "thumb": "https://i.ytimg.com/vi/vZxkCTFUtIY/mqdefault.jpg",
+      "date": "2026-12-24T04:16:18Z",
+      "views": 2,
+      "url": "https://www.youtube.com/watch?v=vZxkCTFUtIY",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "6Bzz9xLbhGM",
+      "title": "VINDICTUS: DEFYING FATE NEW Gameplay + All 6 Heroes (Open Beta January 6, Action RPG)",
+      "channel": "GodTube Gaming",
+      "thumb": "https://i.ytimg.com/vi/6Bzz9xLbhGM/mqdefault.jpg",
+      "date": "2026-12-24T04:01:42Z",
+      "views": 2,
+      "url": "https://www.youtube.com/watch?v=6Bzz9xLbhGM",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "jF530dzAT80",
+      "title": "Vindictus | Defying Fate _ Trailer Noctia • 4K60 Vostfr",
+      "channel": "BogsnakeN7",
+      "thumb": "https://i.ytimg.com/vi/jF530dzAT80/mqdefault.jpg",
+      "date": "2026-12-23T20:54:56Z",
+      "views": 2,
+      "url": "https://www.youtube.com/watch?v=jF530dzAT80",
+      "game": "빈디커스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "9gPm-Gdt-ys",
+      "title": "Molly plays KartRider Rush+.",
+      "channel": "TrinityBlueyFan",
+      "thumb": "https://i.ytimg.com/vi/9gPm-Gdt-ys/mqdefault.jpg",
+      "date": "2026-12-23T10:38:47Z",
+      "views": 2,
+      "url": "https://www.youtube.com/watch?v=9gPm-Gdt-ys",
+      "game": "카트라이더",
+      "plat": "YouTube"
+    },
+    {
       "id": "vEg0mEU1UA8",
       "title": "😱 SAVE THE GIRL FROM THE SHARK! 🦈 CRAZY PIRATE PUZZLE GAME 🔥 #shorts",
       "channel": "NEXON GAMING",
@@ -3507,6 +4750,61 @@
       "views": 1,
       "url": "https://www.youtube.com/watch?v=yHuHNepZzRE",
       "game": "낙원",
+      "plat": "YouTube"
+    },
+    {
+      "id": "pHt3hDxCcY0",
+      "title": "Grid&#39;s game finally exists 🔨 Overgeared the MMO is live in Asia and already topping the charts  Wou",
+      "channel": "Isekai Review",
+      "thumb": "https://i.ytimg.com/vi/pHt3hDxCcY0/mqdefault.jpg",
+      "date": "2026-12-22T17:00:33Z",
+      "views": 1,
+      "url": "https://www.youtube.com/watch?v=pHt3hDxCcY0",
+      "game": "넥슨",
+      "plat": "YouTube"
+    },
+    {
+      "id": "XLDLQC-Qd7I",
+      "title": "[Blue Archive] Mimori Swimsuit Memorial Lobby (Live2D)",
+      "channel": "Mizunashi Kureha",
+      "thumb": "https://i.ytimg.com/vi/XLDLQC-Qd7I/mqdefault.jpg",
+      "date": "2026-12-24T03:00:02Z",
+      "views": 1,
+      "url": "https://www.youtube.com/watch?v=XLDLQC-Qd7I",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "C2Ln3YvM5lA",
+      "title": "Blue Archive | Ikekura Marina ( Qipao ) | Relationship Story 1-3",
+      "channel": "MoiLouhi",
+      "thumb": "https://i.ytimg.com/vi/C2Ln3YvM5lA/mqdefault.jpg",
+      "date": "2026-12-24T01:36:35Z",
+      "views": 1,
+      "url": "https://www.youtube.com/watch?v=C2Ln3YvM5lA",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "sR3LwaNJPhw",
+      "title": "The First Descendant- farm 15k de calibers em 15 dias",
+      "channel": "Avatar Junior",
+      "thumb": "https://i.ytimg.com/vi/sR3LwaNJPhw/mqdefault.jpg",
+      "date": "2026-12-24T05:19:46Z",
+      "views": 1,
+      "url": "https://www.youtube.com/watch?v=sR3LwaNJPhw",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "Pqv-f2iWjDs",
+      "title": "The First Descendant Nell Melee Build",
+      "channel": "Tony Little",
+      "thumb": "https://i.ytimg.com/vi/Pqv-f2iWjDs/mqdefault.jpg",
+      "date": "2026-12-24T01:26:50Z",
+      "views": 1,
+      "url": "https://www.youtube.com/watch?v=Pqv-f2iWjDs",
+      "game": "퍼디",
       "plat": "YouTube"
     },
     {
@@ -4003,11 +5301,220 @@
       "url": "https://www.youtube.com/watch?v=xTz2T1_jjmw",
       "game": "DNF",
       "plat": "YouTube"
+    },
+    {
+      "id": "hbgbR1HD0Jk",
+      "title": "The First Berserker: Khazan | Змей | 01",
+      "channel": "leqbez",
+      "thumb": "https://i.ytimg.com/vi/hbgbR1HD0Jk/mqdefault.jpg",
+      "date": "2026-12-24T04:56:44Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=hbgbR1HD0Jk",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "hJoj1ME0Ljk",
+      "title": "The First Berserker: Khazan | Малука | 03",
+      "channel": "leqbez",
+      "thumb": "https://i.ytimg.com/vi/hJoj1ME0Ljk/mqdefault.jpg",
+      "date": "2026-12-24T04:48:47Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=hJoj1ME0Ljk",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "JyWkFQURNy8",
+      "title": "The First Berserker: Khazan - vs. Viper",
+      "channel": "Xavier Mendoza",
+      "thumb": "https://i.ytimg.com/vi/JyWkFQURNy8/mqdefault.jpg",
+      "date": "2026-12-24T03:14:33Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=JyWkFQURNy8",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "Ww8-ehMopk0",
+      "title": "The First Berserker: Khazan Phantom dancer",
+      "channel": "BishoNoRaziel",
+      "thumb": "https://i.ytimg.com/vi/Ww8-ehMopk0/mqdefault.jpg",
+      "date": "2026-12-24T01:28:32Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=Ww8-ehMopk0",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "o61NukiGvq4",
+      "title": "First Berserker: Khazan Playthrough - Episode 22: Xaldin",
+      "channel": "Raskreaaa",
+      "thumb": "https://i.ytimg.com/vi/o61NukiGvq4/mqdefault.jpg",
+      "date": "2026-12-24T01:00:07Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=o61NukiGvq4",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "Q5eIpYlnZBw",
+      "title": "First Beserker Khazan Part04",
+      "channel": "AllMightyJamie",
+      "thumb": "https://i.ytimg.com/vi/Q5eIpYlnZBw/mqdefault.jpg",
+      "date": "2026-12-24T00:54:54Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=Q5eIpYlnZBw",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "3GQcKhLybE0",
+      "title": "the first berserker: khazan ( parte 5 )",
+      "channel": "RaffaFP",
+      "thumb": "https://i.ytimg.com/vi/3GQcKhLybE0/mqdefault.jpg",
+      "date": "2026-12-24T00:36:19Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=3GQcKhLybE0",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "ecoGMwPOyJQ",
+      "title": "Khazan Ep38",
+      "channel": "Raskreaaa",
+      "thumb": "https://i.ytimg.com/vi/ecoGMwPOyJQ/mqdefault.jpg",
+      "date": "2026-12-24T00:08:10Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=ecoGMwPOyJQ",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "pdKE6KQZPqI",
+      "title": "The First Berserker: Khazan - 04 - Viper",
+      "channel": "Ultra Joe",
+      "thumb": "https://i.ytimg.com/vi/pdKE6KQZPqI/mqdefault.jpg",
+      "date": "2026-12-24T00:07:34Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=pdKE6KQZPqI",
+      "game": "카잔",
+      "plat": "YouTube"
+    },
+    {
+      "id": "YyCsxgFqi1c",
+      "title": "Blue Archive Bonus Special Card Set of 9 🃏✨",
+      "channel": "Roastery hobby",
+      "thumb": "https://i.ytimg.com/vi/YyCsxgFqi1c/mqdefault.jpg",
+      "date": "2026-12-24T05:17:06Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=YyCsxgFqi1c",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "dNWp7fPmmyk",
+      "title": "Blue Archive - Yurizono Seia (Swimsuit ver.) #Shorts #BlueArchive #CharmingChandraGaming",
+      "channel": "CHARMING (Chandra Gaming)",
+      "thumb": "https://i.ytimg.com/vi/dNWp7fPmmyk/mqdefault.jpg",
+      "date": "2026-12-24T05:00:28Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=dNWp7fPmmyk",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "Ht3tIuplWNU",
+      "title": "[4K] Blue Archive | Act 2 Volume 2 &quot;Odyssey&quot; Chapter 1 &quot;The Horizon in Your Eyes&quot; Part 2 |Main Story",
+      "channel": "London22Gaming",
+      "thumb": "https://i.ytimg.com/vi/Ht3tIuplWNU/mqdefault.jpg",
+      "date": "2026-12-24T05:00:19Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=Ht3tIuplWNU",
+      "game": "블루아카이브",
+      "plat": "YouTube"
+    },
+    {
+      "id": "YIXRMrimYL8",
+      "title": "[2027] Free Arc Raiders Hack / Arc Raiders Undetected Cheat / Arc Raiders Aimbot / Safe &amp; Working",
+      "channel": "amitesh Yadav",
+      "thumb": "https://i.ytimg.com/vi/YIXRMrimYL8/mqdefault.jpg",
+      "date": "2026-12-24T04:23:31Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=YIXRMrimYL8",
+      "game": "ARC레이더스",
+      "plat": "YouTube"
+    },
+    {
+      "id": "3LEClHJ-mtI",
+      "title": "HGX plays video games, Helly Merry Christmas Descendant part2|The First Descendant Season 4 ep2|✌️😛",
+      "channel": "HGX plays video games",
+      "thumb": "https://i.ytimg.com/vi/3LEClHJ-mtI/mqdefault.jpg",
+      "date": "2026-12-24T04:30:55Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=3LEClHJ-mtI",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "V1Wj9Z1wzu4",
+      "title": "The First Descendant (Sharen) December Gameplay 6&#39;26",
+      "channel": "Zapzzable2k25 ",
+      "thumb": "https://i.ytimg.com/vi/V1Wj9Z1wzu4/mqdefault.jpg",
+      "date": "2026-12-24T03:38:40Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=V1Wj9Z1wzu4",
+      "game": "퍼디",
+      "plat": "YouTube"
+    },
+    {
+      "id": "J0UxY7YTSvs",
+      "title": "[KartRider] Frozen Broken Snowfield - AI - Knight of Light Unmodified - 1:37.84",
+      "channel": "yixuan shen",
+      "thumb": "https://i.ytimg.com/vi/J0UxY7YTSvs/mqdefault.jpg",
+      "date": "2026-12-23T19:32:06Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=J0UxY7YTSvs",
+      "game": "카트라이더",
+      "plat": "YouTube"
+    },
+    {
+      "id": "GqsvI11j3Kw",
+      "title": "[KartRider] Mine - Mineral Conveyor Belt - AI - Subwoofer V1 Unmodified - 1:16.416",
+      "channel": "yixuan shen",
+      "thumb": "https://i.ytimg.com/vi/GqsvI11j3Kw/mqdefault.jpg",
+      "date": "2026-12-23T19:30:17Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=GqsvI11j3Kw",
+      "game": "카트라이더",
+      "plat": "YouTube"
+    },
+    {
+      "id": "U6hd8ys2WOM",
+      "title": "[KartRider MOD] - Lady Claude - Character Mod",
+      "channel": "yixuan shen",
+      "thumb": "https://i.ytimg.com/vi/U6hd8ys2WOM/mqdefault.jpg",
+      "date": "2026-12-23T19:27:56Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=U6hd8ys2WOM",
+      "game": "카트라이더",
+      "plat": "YouTube"
+    },
+    {
+      "id": "WtV3a-NzrEY",
+      "title": "[KartRider] Frozen Broken Snowfield - AI - Subwoofer V1 Unmodified - 1:34.08",
+      "channel": "yixuan shen",
+      "thumb": "https://i.ytimg.com/vi/WtV3a-NzrEY/mqdefault.jpg",
+      "date": "2026-12-23T19:20:35Z",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=WtV3a-NzrEY",
+      "game": "카트라이더",
+      "plat": "YouTube"
     }
   ],
   "week_label": "2026.12.21~2026.12.27",
   "week_start": "2026-12-20T15:00:00+00:00",
   "week_end": "2026-12-27T14:59:59+00:00",
-  "fetched_at": "2026-12-23T05:26:20.091900+00:00",
-  "count": 364
+  "fetched_at": "2026-12-24T05:29:44.285152+00:00",
+  "count": 501
 }
