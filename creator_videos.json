@@ -5928,6 +5928,13 @@
     "IGN": {
       "nexon": [
         {
+          "id": "S-oVn2pPKI8",
+          "title": "Vindictus: Defying Fate - Official Noctia Character Story Trailer",
+          "date": "2026-12-30T14:25:04Z",
+          "game": "빈디커스",
+          "url": "https://www.youtube.com/watch?v=S-oVn2pPKI8"
+        },
+        {
           "id": "RDov7M1xG2A",
           "title": "Nakwon: Last Paradise - Official Gameplay Beta Release Date Trailer | The Game Awards 2026",
           "date": "2026-12-11T05:30:51Z",
@@ -7801,6 +7808,13 @@
     "GameTrailers": {
       "nexon": [
         {
+          "id": "mujeNgoVWO0",
+          "title": "Vindictus: Defying Fate - Official Noctia Character Story Trailer",
+          "date": "2026-12-30T14:27:32Z",
+          "game": "빈디커스",
+          "url": "https://www.youtube.com/watch?v=mujeNgoVWO0"
+        },
+        {
           "id": "bsffY9r4g6s",
           "title": "Nakwon: Last Paradise - Official Gameplay Beta Release Date Trailer | The Game Awards 2026",
           "date": "2026-12-11T04:41:51Z",
@@ -8370,5 +8384,5 @@
       ]
     }
   },
-  "fetched_at": "2026-12-30T05:38:51.262942+00:00"
+  "fetched_at": "2026-12-31T05:40:13.800555+00:00"
 }
